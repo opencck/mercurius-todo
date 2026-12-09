@@ -7,7 +7,7 @@ namespace Mercurius\Todo;
 /**
  * One step of a plan: an id, what to do, its status and, for a subtask, the id of its parent.
  *
- * spec: packages/todo/BRIEF.md#устройство
+ * spec: packages/todo/BRIEF.md#как-устроено
  * ref: references/hermes-agent/tools/todo_tool.py@e96221fa:L9-L25 — the four statuses and their markers
  */
 final class Item {

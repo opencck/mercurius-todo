@@ -12,7 +12,7 @@ use Mercurius\Todo\TodoStore;
  * Plans in PostgreSQL, table `todo_lists`: a row per place, the items as JSON and the revision. Saving is one
  * statement that writes only over the expected revision.
  *
- * spec: packages/todo/BRIEF.md#устройство
+ * spec: packages/todo/BRIEF.md#как-устроено
  */
 final class PostgresTodoStore implements TodoStore {
     public function __construct(private readonly PostgresLink $db) {}

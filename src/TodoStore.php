@@ -8,7 +8,7 @@ namespace Mercurius\Todo;
  * Where the plans live, one per place (a conversation, a chat). A write names the revision it was made from, so two
  * writers at once do not overwrite each other silently.
  *
- * spec: packages/todo/BRIEF.md#устройство
+ * spec: packages/todo/BRIEF.md#как-устроено
  */
 interface TodoStore {
     /** The plan of a place; an empty list when there is none. */

@@ -8,7 +8,7 @@ namespace Mercurius\Todo;
  * The plan of one conversation: ordered items (the order is the priority) and a revision that grows with every change.
  * The value never changes in place: a write gives a new list.
  *
- * spec: packages/todo/BRIEF.md#устройство
+ * spec: packages/todo/BRIEF.md#как-устроено
  * ref: references/hermes-agent/tools/todo_tool.py@e96221fa:L26-L247 (TodoStore) — replace or merge by id, validation,
  *      dedupe, the in-progress step lifted, dangling and cyclic parents dropped, caps, the render of active items; here
  *      a value object kept by a store, not state in process memory
