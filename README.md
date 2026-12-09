@@ -2,7 +2,7 @@
 
 # mercurius-todo
 
-The plan of a conversation for agents on AMPHP, used by the [Mercurius](https://github.com/opencck/mercurius) agent:
+The todo list of a conversation for agents on AMPHP, used by the [Mercurius](https://github.com/opencck/mercurius) agent:
 items with statuses and subtasks, a write that replaces the list or merges it by item id, the items still to do for a
 shortened context, and a store in memory or on PostgreSQL. The rules follow the todo list of hermes-agent.
 

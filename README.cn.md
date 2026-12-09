@@ -4,7 +4,7 @@
 
 # mercurius-todo
 
-面向 AMPHP 智能体的对话计划，由 [Mercurius](https://github.com/opencck/mercurius) 智能体使用：带状态和子任务的条目；写入时可替换整个列表，或按条目编号合并；为压缩后的上下文提供尚未完成的条目；存储可放在内存或 PostgreSQL 中。规则与 hermes-agent 的待办列表一致。
+面向 AMPHP 智能体的对话待办列表，由 [Mercurius](https://github.com/opencck/mercurius) 智能体使用：带状态和子任务的条目；写入时可替换整个列表，或按条目编号合并；为压缩后的上下文提供尚未完成的条目；存储可放在内存或 PostgreSQL 中。规则与 hermes-agent 的待办列表一致。
 
 ## 安装
 
